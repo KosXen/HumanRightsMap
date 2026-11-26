@@ -69,13 +69,14 @@ The app reads two CSV files from the `data/` folder:
 | File | Columns used | Description |
 |---|---|---|
 | `freedom_stats.csv` | `country`, `ISO`, `Score` | Press freedom score per country |
-| `lgbtq_rights.csv` | `ISO`, `lgbtq_rights` | LGBTQ+ rights score per country |
+| `lgbtq_rights.csv` | 'country', `ISO`, `lgbtq_rights` | LGBTQ+ rights score per country |
 
 The two datasets are joined on the country's **ISO code**. Countries missing from the LGBTQ+ dataset appear without a score on that tab.
 
 **Sources:** 
 
 - Press Freedom from Reporters Without Borders report, 2025
+- LGBTQ+ rights from equaldex.com, 2026
 
 ## Project Structure
 
