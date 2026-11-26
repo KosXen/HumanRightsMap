@@ -1,196 +1,198 @@
-Country,ISO,lgbtq_rights
-Afghanistan,AFG,0.51
-Albania,ALB,62.27
-Algeria,DZA,3.72
-Andorra,AND,85.71
-Angola,AGO,48.64
-Antigua and Barbuda,ATG,44.65
-Argentina,ARG,89.35
-Armenia,ARM,43.18
-Australia,AUS,87.73
-Austria,AUT,90.68
-Azerbaijan,AZE,29.76
-Bahamas,BHS,45.12
-Bahrain,BHR,31.11
-Bangladesh,BGD,14.72
-Barbados,BRB,42.44
-Belarus,BLR,37.73
-Belgium,BEL,86.43
-Belize,BLZ,51.22
-Benin,BEN,41.91
-Bhutan,BTN,56.76
-Bolivia,BOL,85.24
-Bosnia and Herzegovina,BIH,59.7
-Botswana,BWA,56.1
-Brazil,BRA,95.06
-Brunei,BRN,3.26
-Bulgaria,BGR,51.82
-Burkina Faso,BFA,29.47
-Burundi,BDI,7.91
-Cambodia,KHM,45
-Cameroon,CMR,3.16
-Canada,CAN,95.35
-Cape Verde,CPV,49.47
-Central African Republic,CAF,27.03
-Chad,TCD,15
-Chile,CHL,100
-China,CHN,42.38
-Colombia,COL,97.73
-Comoros,COM,12.82
-Congo,COG,47.62
-Costa Rica,CRI,83.33
-Cote d'Ivoire,CIV,33
-Croatia,HRV,78.64
-Cuba,CUB,80.91
-Cyprus,CYP,78
-Czechia,CZE,75.46
-Democratic Republic of Congo,COD,32.09
-Denmark,DNK,92.86
-Djibouti,DJI,37.3
-Dominica,DMA,44.87
-Dominican Republic,DOM,40.48
-East Timor,TLS,48.84
-Ecuador,ECU,87.5
-Egypt,EGY,5.12
-El Salvador,SLV,41.03
-Equatorial Guinea,GNQ,38.18
-Eritrea,ERI,4.87
-Estonia,EST,80.48
-Eswatini,SWZ,26.22
-Ethiopia,ETH,6.51
-Fiji,FJI,59.76
-Finland,FIN,85
-France,FRA,88.64
-Gabon,GAB,41
-Gambia,GMB,1.84
-Georgia,GEO,45.58
-Germany,DEU,100
-Ghana,GHA,19.51
-Greece,GRC,89.55
-Greenland,GRL,90.75
-Grenada,GRD,25.26
-Guatemala,GTM,46.05
-Guinea,GIN,16.92
-Guinea-Bissau,GNB,49.71
-Guyana,GUY,25.8
-Haiti,HTI,45.46
-Honduras,HND,55.71
-Hungary,HUN,60.46
-Iceland,ISL,97.62
-India,IND,61.16
-Indonesia,IDN,32.27
-Iran,IRN,6.05
-Iraq,IRQ,3
-Ireland,IRL,85
-Israel,ISR,76.36
-Italy,ITA,68.68
-Jamaica,JAM,24.76
-Japan,JPN,58
-Jordan,JOR,33.66
-Kazakhstan,KAZ,38.52
-Kenya,KEN,20.79
-Kiribati,KIR,28.33
-Kuwait,KWT,5.64
-Kyrgyzstan,KGZ,33.85
-Laos,LAO,47.27
-Latvia,LVA,61.86
-Lebanon,LBN,17.56
-Lesotho,LSO,51.91
-Liberia,LBR,27.18
-Libya,LBY,4.29
-Liechtenstein,LIE,68.57
-Lithuania,LTU,67.73
-Luxembourg,LUX,80.8
-Madagascar,MDG,40
-Malawi,MWI,12.09
-Malaysia,MYS,8.21
-Maldives,MDV,15.79
-Mali,MLI,4.29
-Malta,MLT,100
-Marshall Islands,MHL,56.76
-Mauritania,MRT,2.79
-Mauritius,MUS,53.9
-Mexico,MEX,84.63
-Micronesia (country),FSM,53.14
-Moldova,MDA,63.7
-Monaco,MCO,54.6
-Mongolia,MNG,63.42
-Montenegro,MNE,72.27
-Morocco,MAR,7.91
-Mozambique,MOZ,48.21
-Myanmar,MMR,11.71
-Namibia,NAM,51.43
-Nauru,NRU,48.44
-Nepal,NPL,82.58
-Netherlands,NLD,90.46
-New Zealand,NZL,87.05
-Nicaragua,NIC,41.46
-Niger,NER,38.97
-Nigeria,NGA,4.6
-North Korea,PRK,32.11
-North Macedonia,MKD,60.91
-Norway,NOR,86.82
-Oman,OMN,2.93
-Pakistan,PAK,30.93
-Palau,PLW,43.75
-Panama,PAN,44
-Papua New Guinea,PNG,21
-Paraguay,PRY,41.36
-Peru,PER,61
-Philippines,PHL,54.75
-Poland,POL,61.36
-Portugal,PRT,93.18
-Qatar,QAT,4.39
-Romania,ROU,55.46
-Russia,RUS,31.55
-Rwanda,RWA,42.27
-Saint Kitts and Nevis,KNA,47.43
-Saint Lucia,LCA,29.1
-Saint Vincent and the Grenadines,VCT,18.42
-Samoa,WSM,21.47
-San Marino,SMR,63.64
-Sao Tome and Principe,STP,50
-Saudi Arabia,SAU,2.93
-Senegal,SEN,3.24
-Serbia,SRB,62.27
-Seychelles,SYC,51.43
-Sierra Leone,SLE,22.44
-Singapore,SGP,44.29
-Slovakia,SVK,65.8
-Slovenia,SVN,83.64
-Solomon Islands,SLB,17.65
-Somalia,SOM,1
-South Africa,ZAF,83.64
-South Korea,KOR,60
-South Sudan,SSD,6.83
-Spain,ESP,99.86
-Sri Lanka,LKA,24.39
-Sudan,SDN,5.75
-Suriname,SUR,63.08
-Sweden,SWE,80.46
-Switzerland,CHE,75.91
-Syria,SYR,10.24
-Taiwan,TWN,72.96
-Tajikistan,TJK,35.12
-Tanzania,TZA,8.46
-Thailand,THA,69.05
-Togo,TGO,6.11
-Tonga,TON,20.59
-Trinidad and Tobago,TTO,27.96
-Tunisia,TUN,10.53
-Turkey,TUR,35.46
-Turkmenistan,TKM,19.87
-Tuvalu,TUV,26.52
-Uganda,UGA,0.56
-Ukraine,UKR,57.27
-United Arab Emirates,ARE,0.47
-United Kingdom,GBR,81.59
-United States,USA,79.63
-Uruguay,URY,93.18
-Uzbekistan,UZB,23.21
-Vanuatu,VUT,42.56
-Venezuela,VEN,50
-Vietnam,VNM,52.27
-Yemen,YEM,2.86
-Zambia,ZMB,4.88
-Zimbabwe,ZWE,17.5
+﻿Country,ISO,lgbtq_rights
+Afghanistan,AFG,1
+Albania,ALB,48
+Algeria,DZA,13
+Andorra,AND,80
+Angola,AGO,42
+Antigua and Barbuda,ATG,39
+Argentina,ARG,75
+Armenia,ARM,26
+Australia,AUS,78
+Austria,AUT,74
+Azerbaijan,AZE,19
+Bahamas,BHS,30
+Bahrain,BHR,37
+Bangladesh,BGD,26
+Barbados,BRB,55
+Belarus,BLR,26
+Belgium,BEL,78
+Belize,BLZ,50
+Benin,BEN,29
+Bhutan,BTN,51
+Bolivia,BOL,63
+Bosnia and Herzegovina,BIH,51
+Botswana,BWA,53
+Brazil,BRA,74
+Brunei,BRN,4
+Bulgaria,BGR,44
+Burkina Faso,BFA,10
+Burundi,BDI,11
+Côte d’Ivoire,CIV,23
+Cambodia,KHM,48
+Cameroon,CMR,11
+Canada,CAN,78
+Cape Verde,CPV,68
+Central African Republic,CAF,29
+Chad,TCD,18
+Chile,CHL,80
+China,CHN,56
+Colombia,COL,71
+Comoros,COM,19
+Costa Rica,CRI,69
+Croatia,HRV,57
+Cuba,CUB,79
+Cyprus,CYP,51
+Czechia,CZE,72
+Democratic Republic of the Congo,COD,22
+Denmark,DNK,82
+Djibouti,DJI,33
+Dominica,DMA,32
+Dominican Republic,DOM,37
+Ecuador,ECU,64
+Egypt,EGY,10
+El Salvador,SLV,43
+Equatorial Guinea,GNQ,39
+Eritrea,ERI,11
+Estonia,EST,58
+Eswatini,SWZ,23
+Ethiopia,ETH,12
+Federated States of Micronesia,FSM,44
+Fiji,FJI,52
+Finland,FIN,76
+France,FRA,74
+Gabon,GAB,24
+Gambia,GMB,4
+Georgia,GEO,30
+Germany,DEU,80
+Ghana,GHA,15
+Greece,GRC,66
+Grenada,GRD,25
+Guatemala,GTM,36
+Guinea,GIN,17
+Guinea-Bissau,GNB,38
+Guyana,GUY,39
+Haiti,HTI,29
+Honduras,HND,46
+Hungary,HUN,52
+Iceland,ISL,93
+India,IND,52
+Indonesia,IDN,12
+Iran,IRN,6
+Iraq,IRQ,12
+Ireland,IRL,70
+Israel,ISR,62
+Italy,ITA,66
+Jamaica,JAM,22
+Japan,JPN,53
+Jordan,JOR,15
+Kazakhstan,KAZ,23
+Kenya,KEN,28
+Kiribati,KIR,26
+Kosovo,XKX,48
+Kuwait,KWT,7
+Kyrgyzstan,KGZ,22
+Laos,LAO,46
+Latvia,LVA,47
+Lebanon,LBN,14
+Lesotho,LSO,44
+Liberia,LBR,17
+Libya,LBY,13
+Liechtenstein,LIE,69
+Lithuania,LTU,47
+Luxembourg,LUX,67
+Madagascar,MDG,29
+Malawi,MWI,9
+Malaysia,MYS,17
+Maldives,MDV,8
+Mali,MLI,10
+Malta,MLT,80
+Marshall Islands,MHL,48
+Mauritania,MRT,10
+Mauritius,MUS,56
+Mexico,MEX,71
+Moldova,MDA,38
+Monaco,MCO,55
+Mongolia,MNG,39
+Montenegro,MNE,56
+Morocco,MAR,13
+Mozambique,MOZ,48
+Myanmar,MMR,26
+Namibia,NAM,42
+Nauru,NRU,40
+Nepal,NPL,71
+Netherlands,NLD,77
+New Zealand,NZL,80
+Nicaragua,NIC,44
+Niger,NER,10
+Nigeria,NGA,11
+North Korea,PRK,37
+North Macedonia,MKD,49
+Norway,NOR,89
+Oman,OMN,4
+Pakistan,PAK,34
+Palau,PLW,29
+Palestine,PSE,18
+Panama,PAN,40
+Papua New Guinea,PNG,25
+Paraguay,PRY,35
+Peru,PER,53
+Philippines,PHL,54
+Poland,POL,51
+Portugal,PRT,77
+Qatar,QAT,7
+Republic of the Congo,COG,28
+Romania,ROU,46
+Russia,RUS,27
+Rwanda,RWA,35
+Saint Kitts and Nevis,KNA,34
+Saint Lucia,LCA,35
+Saint Vincent and the Grenadines,VCT,19
+Samoa,WSM,17
+San Marino,SMR,67
+Sao Tome and Principe,STP,45
+Saudi Arabia,SAU,13
+Senegal,SEN,5
+Serbia,SRB,51
+Seychelles,SYC,61
+Sierra Leone,SLE,16
+Singapore,SGP,44
+Slovakia,SVK,46
+Slovenia,SVN,64
+Solomon Islands,SLB,22
+Somalia,SOM,4
+South Africa,ZAF,67
+South Korea,KOR,43
+South Sudan,SSD,11
+Spain,ESP,83
+Sri Lanka,LKA,29
+Sudan,SDN,13
+Suriname,SUR,41
+Sweden,SWE,77
+Switzerland,CHE,70
+Syria,SYR,18
+Taiwan,TWN,60
+Tajikistan,TJK,40
+Tanzania,TZA,15
+Thailand,THA,65
+Timor-Leste,TLS,55
+Togo,TGO,12
+Tonga,TON,14
+Trinidad and Tobago,TTO,36
+Tunisia,TUN,14
+Turkey,TUR,33
+Turkmenistan,TKM,17
+Tuvalu,TUV,23
+Uganda,UGA,10
+Ukraine,UKR,48
+United Arab Emirates,ARE,12
+United Kingdom,GBR,64
+United States,USA,66
+Uruguay,URY,87
+Uzbekistan,UZB,19
+Vanuatu,VUT,39
+Vatican City,VAT,33
+Venezuela,VEN,54
+Vietnam,VNM,52
+Yemen,YEM,10
+Zambia,ZMB,9
+Zimbabwe,ZWE,13
